@@ -1,0 +1,10 @@
+{
+  "OrderId": "7525beef-cb98-46de-95e4-886bed9ea3d3",
+  "CustomerName": "Customer 871",
+  "OrderDate": "2025-12-12T05:03:33.2812076Z",
+  "Items": [
+    "Item A",
+    "Item B"
+  ],
+  "TotalAmount": 881.3534439634118
+}

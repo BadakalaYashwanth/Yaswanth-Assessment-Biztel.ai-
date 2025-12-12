@@ -1,0 +1,17 @@
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\bin\Debug\net8.0\OrderProcessor.Generator.exe
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\bin\Debug\net8.0\OrderProcessor.Generator.deps.json
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\bin\Debug\net8.0\OrderProcessor.Generator.runtimeconfig.json
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\bin\Debug\net8.0\OrderProcessor.Generator.dll
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\bin\Debug\net8.0\OrderProcessor.Generator.pdb
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\bin\Debug\net8.0\CommandLine.dll
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\obj\Debug\net8.0\OrderProcessor.Generator.csproj.AssemblyReference.cache
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\obj\Debug\net8.0\OrderProcessor.Generator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\obj\Debug\net8.0\OrderProcessor.Generator.AssemblyInfoInputs.cache
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\obj\Debug\net8.0\OrderProcessor.Generator.AssemblyInfo.cs
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\obj\Debug\net8.0\OrderProcessor.Generator.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\obj\Debug\net8.0\OrderPro.17998589.Up2Date
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\obj\Debug\net8.0\OrderProcessor.Generator.dll
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\obj\Debug\net8.0\refint\OrderProcessor.Generator.dll
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\obj\Debug\net8.0\OrderProcessor.Generator.pdb
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\obj\Debug\net8.0\OrderProcessor.Generator.genruntimeconfig.cache
+C:\Users\ASUS\OneDrive\Desktop\Biztel.ai\OrderProcessor\OrderProcessor.Generator\obj\Debug\net8.0\ref\OrderProcessor.Generator.dll

@@ -1,0 +1,10 @@
+{
+  "OrderId": "a8cf829f-b6f0-4dad-b99b-4bf0f5d0eb71",
+  "CustomerName": "Customer 604",
+  "OrderDate": "2025-12-12T05:03:37.2902114Z",
+  "Items": [
+    "Item A",
+    "Item B"
+  ],
+  "TotalAmount": 1933.7908608742869
+}

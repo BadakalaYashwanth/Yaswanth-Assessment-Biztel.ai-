@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "0O1EIk8cGNo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ASUS\\OneDrive\\Desktop\\Biztel.ai\\OrderProcessor\\OrderProcessor.Generator\\OrderProcessor.Generator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ASUS\\.nuget\\packages\\commandlineparser\\2.9.1\\commandlineparser.2.9.1.nupkg.sha512"
+  ],
+  "logs": []
+}
